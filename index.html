@@ -1,13 +1,13 @@
-<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Задача дня — с подсказками</title><style>*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:#FBFAF6;color:#17262D}header{padding:26px 20px 12px;border-bottom:1px solid #E4E0D6}h1{margin:0 0 6px;font-size:26px}.sub{color:#5b6b73;font-size:14px}main{max-width:900px;margin:0 auto;padding:18px}button{font:inherit;cursor:pointer;border:1px solid #E4E0D6;background:#fff;border-radius:10px;padding:7px 12px}button:hover{border-color:#B8471C;color:#B8471C}button.on{background:#17262D;color:#fff;border-color:#17262D}input,select{font:inherit;padding:8px 10px;border:1px solid #E4E0D6;border-radius:10px;background:#fff}
-.bar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:12px;font-size:14px;color:#5b6b73}.bar b{color:#17262D}
-.card{background:#fff;border:1px solid #E4E0D6;border-radius:14px;padding:16px}
-.title{font-size:17px;font-weight:600;margin:0 0 8px}.problem{font-size:16px;background:#f4f2ec;border-radius:10px;padding:12px;margin-bottom:10px}
-.hints{display:flex;flex-direction:column;gap:8px}.hint{border:1px dashed #d8d2c4;border-radius:10px;padding:10px 12px;font-size:15px;background:#fffdf8}
-.hint .lab{font-weight:600;color:#17697F}.hint .tx{display:none}.hint.show .tx{display:block}
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Задача дня — с подсказками</title><style>*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:#0a0e1a;color:#e2e8f0}header{padding:26px 20px 12px;border-bottom:1px solid #334155}h1{margin:0 0 6px;font-size:26px}.sub{color:#94a3b8;font-size:14px}main{max-width:900px;margin:0 auto;padding:18px}button{font:inherit;cursor:pointer;border:1px solid #334155;background:#141b2d;border-radius:10px;padding:7px 12px}button:hover{border-color:#60a5fa;color:#60a5fa}button.on{background:#e2e8f0;color:#fff;border-color:#e2e8f0}input,select{font:inherit;padding:8px 10px;border:1px solid #334155;border-radius:10px;background:#141b2d}
+.bar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:12px;font-size:14px;color:#94a3b8}.bar b{color:#e2e8f0}
+.card{background:#141b2d;border:1px solid #334155;border-radius:14px;padding:16px}
+.title{font-size:17px;font-weight:600;margin:0 0 8px}.problem{font-size:16px;background:#1e293b;border-radius:10px;padding:12px;margin-bottom:10px}
+.hints{display:flex;flex-direction:column;gap:8px}.hint{border:1px dashed #d8d2c4;border-radius:10px;padding:10px 12px;font-size:15px;background:#141b2ddf8}
+.hint .lab{font-weight:600;color:#60a5fa}.hint .tx{display:none}.hint.show .tx{display:block}
 .btnrow{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
-.sol{display:none;font-size:15px;background:#eef7f1;border-radius:10px;padding:12px;margin-top:12px}.sol.show{display:block}
-.ans{font-weight:700;color:#B8471C}
-</style></head><body><header><h1>Задача дня</h1><div class="sub">Каждый день — новая задача. Подсказки открываются по одной: намек → идея → почти решение.</div></header>
+.sol{display:none;font-size:15px;background:#14532d;border-radius:10px;padding:12px;margin-top:12px}.sol.show{display:block}
+.ans{font-weight:700;color:#60a5fa}
+h1{background:linear-gradient(90deg,#3b82f6,#8b5cf6);-webkit-background-clip:text;-webkit-text-fill-color:transparent}.card:hover{border-color:#3b82f6;transform:translateY(-2px);box-shadow:0 4px 12px rgba(59,130,246,.15)}button:hover{border-color:#3b82f6;color:#60a5fa}</style></head><body><header><h1>Задача дня</h1><div class="sub">Каждый день — новая задача. Подсказки открываются по одной: намек → идея → почти решение.</div></header>
 <main><div class="bar"><span>День: <b id="day"></b></span><span>Решено: <b id="done">0</b></span><span>Серия дней: <b id="streak">0</b></span></div>
 <div class="card"><div class="title" id="title"></div><div class="problem" id="problem"></div><div class="hints" id="hints"></div><div class="btnrow"><button id="showSol">Показать решение</button><button id="mark">Отметить решено ✓</button></div><div class="sol" id="sol"></div></div></main>
 <script>
